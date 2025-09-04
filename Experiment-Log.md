@@ -123,6 +123,8 @@
 | ![image](https://github.com/user-attachments/assets/ca679b60-6947-428f-833c-2352fefafe12) | ![image](https://github.com/user-attachments/assets/ed844743-d94c-4915-904d-69ed33108d1a) |
 | - | - |
 
+* We used Arduino code here, changing the delay to 20 seconds instead of the default 1: <https://github.com/DFRobot/DFRobot_MAX31855/blob/main/examples/readTemp/readTemp.ino>
+
 * As well, we could accurately determine the temperature of the oven over time without opening the oven to check temperatures. (Note that we still had to open and close it to put in the kilns.) Unfortunately, the Arduino IDE reset and we couldn't get the output, but we still have documentation in regards to the heating. The heating inside of the oven followed a linear scale, eventually plateauing at the toaster oven's given temperature.
 
 * Similarly to the last experiment, we split it into two different blocks: the red one being all in one attempt while the blue block was filled in 1/2th at a time.
